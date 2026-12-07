@@ -106,7 +106,7 @@ GUILD_ID=123456789012345678 npm run deploy
 
 ### Configuration
 
-Tout se règle dans `.env` (modèle complet : [`.env.example`](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/.env.example)). Les variables
+Tout se règle dans `.env` (modèle complet : [`.env.example`](https://github.com/expliquemoi/amiri-musique/blob/main/.env.example)). Les variables
 essentielles :
 
 | Variable | Rôle |
@@ -142,7 +142,7 @@ amiri-musique/
 
 ## PocketPM — le gestionnaire de processus
 
-[`launcher/`](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/README.md) contient **PocketPM** : un superviseur de processus inspiré de
+[`launcher/`](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/README.md) contient **PocketPM** : un superviseur de processus inspiré de
 PM2, **sans aucune dépendance npm**, qui tourne sur un ordinateur comme sur un téléphone Android
 (Termux). Il redémarre les processus qui tombent, tronque les journaux, mesure CPU/RAM et persiste
 sa liste au redémarrage.
@@ -166,7 +166,7 @@ pocketpm ui --open                   # tableau de bord dans le navigateur
 
 ### Application Android
 
-[`launcher/android/`](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/android/README.md) — application Kotlin native : même travail
+[`launcher/android/`](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/android/README.md) — application Kotlin native : même travail
 **sans PC, sans Termux et sans Node.js**, via **Shizuku** (ou root). Service de premier plan,
 journaux complets, CPU/RAM, démarrage au boot, import de bot par ZIP, édition de `.env`,
 tableau de bord et six thèmes.
@@ -178,7 +178,7 @@ cd launcher/android && ./gradlew assembleRelease
 
 ### Application de bureau
 
-[`launcher/desktop/`](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/desktop/README.md) — **PocketPM Desktop**, application Electron
+[`launcher/desktop/`](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/desktop/README.md) — **PocketPM Desktop**, application Electron
 (Windows, macOS, Linux) : tableau de bord, courbe de charge, détail par processus, journaux,
 assistant de lancement en quatre étapes (environnement → projet/ZIP → dépendances → démarrage),
 plugins activables, diagnostic des erreurs et failles, moteurs PocketPM **ou PM2**, accès mobile
@@ -188,13 +188,13 @@ par QR code.
 cd launcher/desktop && npm install && npm start
 ```
 
-![PocketPM Desktop](https://github.com/expliquemoi/amiri-musique/blob/main/](https://raw.githubusercontent.com/expliquemoi/amiri-musique/main/launcher/desktop/dev/apercu-dashboard.png)
+![PocketPM Desktop](https://raw.githubusercontent.com/expliquemoi/amiri-musique/main/launcher/desktop/dev/apercu-dashboard.png)
 
-![Assistant de lancement](https://github.com/expliquemoi/amiri-musique/blob/main/](https://raw.githubusercontent.com/expliquemoi/amiri-musique/main/launcher/desktop/dev/apercu-lancement.png)
+![Assistant de lancement](https://raw.githubusercontent.com/expliquemoi/amiri-musique/main/launcher/desktop/dev/apercu-lancement.png)
 
 ### Installateur PocketPM Setup
 
-[`launcher/desktop/installer/`](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/desktop/installer/README.md) — installateur graphique
+[`launcher/desktop/installer/`](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/desktop/installer/README.md) — installateur graphique
 dédié : choix du dossier, raccourcis bureau et menu, démarrage automatique, journal d’installation
 en direct, désinstallation propre (les données `~/.pocketpm` sont conservées).
 
@@ -206,7 +206,7 @@ cd launcher/desktop/installer && ../node_modules/.bin/electron .
 (Windows 10/11 64 bits, application et Electron inclus, aucun Node.js à installer). Il est
 joint à la [release GitHub](https://github.com/expliquemoi/pocketpm-releases/releases/latest).
 
-![PocketPM Setup](https://github.com/expliquemoi/amiri-musique/blob/main/](https://raw.githubusercontent.com/expliquemoi/amiri-musique/main/launcher/desktop/installer/dev/apercu-setup-accueil.png)
+![PocketPM Setup](https://raw.githubusercontent.com/expliquemoi/amiri-musique/main/launcher/desktop/installer/dev/apercu-setup-accueil.png)
 
 ### Accès mobile (QR code / PIN)
 
@@ -215,7 +215,7 @@ interface pour téléphone : liste des bots, CPU/RAM, journaux, démarrage/arrê
 L’appairage se fait par **QR code** ou **code à 6 chiffres**, puis une session `HttpOnly` de
 12 heures. Désactivé par défaut ; le jeton du démon ne quitte jamais l’ordinateur.
 
-![Accès mobile](https://github.com/expliquemoi/amiri-musique/blob/main/](https://raw.githubusercontent.com/expliquemoi/amiri-musique/main/launcher/desktop/dev/apercu-mobile.png)
+![Accès mobile](https://raw.githubusercontent.com/expliquemoi/amiri-musique/main/launcher/desktop/dev/apercu-mobile.png)
 
 ---
 
@@ -244,14 +244,14 @@ curl -s -H "Authorization: Bearer $(pocketpm api --print-token)" \
 - Jeton **dédié à l’API**, distinct du jeton interne du démon.
 - Options : `--host`, `--port`, `--token`, `--rate-limit`, `--origins`, `--print-token`.
 
-Détails et référence des routes : [launcher/api/README.md](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/api/README.md).
+Détails et référence des routes : [launcher/api/README.md](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/api/README.md).
 
 ---
 
 ## Sécurité
 
 - **Aucun secret dans le dépôt.** `.env` est ignoré (voir `.gitignore`), un modèle sans valeur est
-  fourni dans [`.env.example`](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/.env.example).
+  fourni dans [`.env.example`](https://github.com/expliquemoi/amiri-musique/blob/main/.env.example).
 - Si un `.env` a déjà été poussé un jour, **régénérez le jeton Discord** : le retirer du suivi ne
   l’efface pas de l’historique Git.
 - Les API (démon et `/v1`) n’écoutent que sur `127.0.0.1` par défaut et exigent un jeton.
@@ -264,16 +264,16 @@ Détails et référence des routes : [launcher/api/README.md](https://github.com
 
 | Sujet | Document |
 |---|---|
-| Démon — installation | [launcher/docs/INSTALLATION.md](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/docs/INSTALLATION.md) |
-| Démon — commandes | [launcher/docs/COMMANDES.md](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/docs/COMMANDES.md) |
-| Démon — architecture | [launcher/docs/ARCHITECTURE.md](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/docs/ARCHITECTURE.md) |
-| Démon — dépannage | [launcher/docs/DEPANNAGE.md](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/docs/DEPANNAGE.md) |
-| Démon — API interne | [launcher/docs/API.md](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/docs/API.md) |
-| Android / Termux | [launcher/docs/ANDROID.md](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/docs/ANDROID.md) |
-| Application Android | [launcher/android/README.md](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/android/README.md) · [architecture](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/android/docs/ARCHITECTURE.md) · [compiler](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/android/docs/CONSTRUIRE.md) · [versions](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/android/CHANGELOG.md) |
-| Application de bureau | [launcher/desktop/README.md](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/desktop/README.md) |
-| Installateur | [launcher/desktop/installer/README.md](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/desktop/installer/README.md) |
-| API v1 | [launcher/api/README.md](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/api/README.md) |
+| Démon — installation | [launcher/docs/INSTALLATION.md](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/docs/INSTALLATION.md) |
+| Démon — commandes | [launcher/docs/COMMANDES.md](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/docs/COMMANDES.md) |
+| Démon — architecture | [launcher/docs/ARCHITECTURE.md](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/docs/ARCHITECTURE.md) |
+| Démon — dépannage | [launcher/docs/DEPANNAGE.md](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/docs/DEPANNAGE.md) |
+| Démon — API interne | [launcher/docs/API.md](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/docs/API.md) |
+| Android / Termux | [launcher/docs/ANDROID.md](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/docs/ANDROID.md) |
+| Application Android | [launcher/android/README.md](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/android/README.md) · [architecture](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/android/docs/ARCHITECTURE.md) · [compiler](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/android/docs/CONSTRUIRE.md) · [versions](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/android/CHANGELOG.md) |
+| Application de bureau | [launcher/desktop/README.md](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/desktop/README.md) |
+| Installateur | [launcher/desktop/installer/README.md](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/desktop/installer/README.md) |
+| API v1 | [launcher/api/README.md](https://github.com/expliquemoi/amiri-musique/blob/main/launcher/api/README.md) |
 
 ---
 
@@ -303,15 +303,15 @@ Archives prêtes à installer (générées avec `npm pack`, sans dépendance) :
 
 | Archive | Contenu | Commande |
 |---|---|---|
-| [`release/pocketpm-1.1.0.tgz`](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/release/pocketpm-1.1.0.tgz) | CLI + démon + tableau de bord **+ API v1** | `npm install -g ./release/pocketpm-1.1.0.tgz` |
-| [`release/pocketpm-api-1.1.0.tgz`](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/release/pocketpm-api-1.1.0.tgz) | API v1 seule (installation séparée) | `npm install -g ./release/pocketpm-api-1.1.0.tgz` |
+| [`release/pocketpm-1.1.0.tgz`](https://github.com/expliquemoi/amiri-musique/blob/main/release/pocketpm-1.1.0.tgz) | CLI + démon + tableau de bord **+ API v1** | `npm install -g ./release/pocketpm-1.1.0.tgz` |
+| [`release/pocketpm-api-1.1.0.tgz`](https://github.com/expliquemoi/amiri-musique/blob/main/release/pocketpm-api-1.1.0.tgz) | API v1 seule (installation séparée) | `npm install -g ./release/pocketpm-api-1.1.0.tgz` |
 
 ```bash
 npm install -g ./release/pocketpm-1.1.0.tgz
 pocketpm help
 ```
 
-Détails et republication : [release/README.md](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/release/README.md).
+Détails et republication : [release/README.md](https://github.com/expliquemoi/amiri-musique/blob/main/release/README.md).
 
 ## Contribuer
 
@@ -324,6 +324,6 @@ Détails et republication : [release/README.md](https://github.com/expliquemoi/a
 
 ## Licence
 
-[MIT](https://github.com/expliquemoi/amiri-musique/blob/main/](https://github.com/expliquemoi/amiri-musique/blob/main/LICENSE) — © Amiri Musique et contributeurs.
+[MIT](https://github.com/expliquemoi/amiri-musique/blob/main/LICENSE) — © Amiri Musique et contributeurs.
 
 Projet de fan, non officiel : aucune affiliation avec Discord, YouTube, Spotify ou SoundCloud.
