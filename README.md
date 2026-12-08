@@ -188,9 +188,17 @@ par QR code.
 cd launcher/desktop && npm install && npm start
 ```
 
-![PocketPM Desktop](https://raw.githubusercontent.com/expliquemoi/amiri-musique/main/launcher/desktop/dev/apercu-dashboard.png)
+![PocketPM Desktop](https://raw.githubusercontent.com/expliquemoi/pocketpm-releases/main/docs/apercu-dashboard.png)
 
-![Assistant de lancement](https://raw.githubusercontent.com/expliquemoi/amiri-musique/main/launcher/desktop/dev/apercu-lancement.png)
+![Assistant de lancement](https://raw.githubusercontent.com/expliquemoi/pocketpm-releases/main/docs/apercu-lancement.png)
+
+![Journaux](https://raw.githubusercontent.com/expliquemoi/pocketpm-releases/main/docs/apercu-journaux.png)
+
+![Diagnostic](https://raw.githubusercontent.com/expliquemoi/pocketpm-releases/main/docs/apercu-diagnostic.png)
+
+![Plugins](https://raw.githubusercontent.com/expliquemoi/pocketpm-releases/main/docs/apercu-plugins.png)
+
+![Système](https://raw.githubusercontent.com/expliquemoi/pocketpm-releases/main/docs/apercu-systeme.png)
 
 ### Installateur PocketPM Setup
 
@@ -206,7 +214,15 @@ cd launcher/desktop/installer && ../node_modules/.bin/electron .
 (Windows 10/11 64 bits, application et Electron inclus, aucun Node.js à installer). Il est
 joint à la [release GitHub](https://github.com/expliquemoi/pocketpm-releases/releases/latest).
 
-![PocketPM Setup](https://raw.githubusercontent.com/expliquemoi/amiri-musique/main/launcher/desktop/installer/dev/apercu-setup-accueil.png)
+![PocketPM Setup](https://raw.githubusercontent.com/expliquemoi/pocketpm-releases/main/docs/apercu-setup-accueil.png)
+
+![Étape 2 — dossier d’installation](https://raw.githubusercontent.com/expliquemoi/pocketpm-releases/main/docs/apercu-setup-destination.png)
+
+![Étape 3 — options](https://raw.githubusercontent.com/expliquemoi/pocketpm-releases/main/docs/apercu-setup-options.png)
+
+![Étape 4 — installation](https://raw.githubusercontent.com/expliquemoi/pocketpm-releases/main/docs/apercu-setup-installation.png)
+
+![Étape 5 — terminé](https://raw.githubusercontent.com/expliquemoi/pocketpm-releases/main/docs/apercu-setup-termine.png)
 
 ### Accès mobile (QR code / PIN)
 
@@ -215,7 +231,9 @@ interface pour téléphone : liste des bots, CPU/RAM, journaux, démarrage/arrê
 L’appairage se fait par **QR code** ou **code à 6 chiffres**, puis une session `HttpOnly` de
 12 heures. Désactivé par défaut ; le jeton du démon ne quitte jamais l’ordinateur.
 
-![Accès mobile](https://raw.githubusercontent.com/expliquemoi/amiri-musique/main/launcher/desktop/dev/apercu-mobile.png)
+![Accès mobile](https://raw.githubusercontent.com/expliquemoi/pocketpm-releases/main/docs/apercu-mobile.png)
+
+![Interface sur téléphone](https://raw.githubusercontent.com/expliquemoi/pocketpm-releases/main/docs/apercu-mobile-telephone.png)
 
 ---
 
