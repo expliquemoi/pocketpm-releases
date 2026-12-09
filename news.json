@@ -10,7 +10,14 @@
       "action": {
         "label": "Télécharger PocketPM 1.1.0",
         "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.1.0"
-      }
+      },
+      "source": "PocketPM 1.1.0",
+      "links": [
+        {
+          "label": "Télécharger PocketPM 1.1.0",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.1.0"
+        }
+      ]
     },
     {
       "id": "2026-12-09-canaux",
@@ -22,7 +29,14 @@
       "action": {
         "label": "Voir les versions",
         "url": "https://github.com/expliquemoi/pocketpm-releases/releases"
-      }
+      },
+      "source": "PocketPM 1.5",
+      "links": [
+        {
+          "label": "Voir les versions",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases"
+        }
+      ]
     }
   ]
 }
