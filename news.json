@@ -1,6 +1,18 @@
 {
   "messages": [
     {
+      "id": "2026-12-09-telechargements",
+      "level": "info",
+      "title": "PocketPM 1.1.0 : Windows, Linux et Android sur la même page",
+      "from": "2026-12-09T00:00:00Z",
+      "until": "2027-06-01T00:00:00Z",
+      "body": "Tout se télécharge sur la release v1.1.0. Windows : PocketPM-Setup-1.1.0.exe. Linux : PocketPM-1.1.0.AppImage ou PocketPM-1.1.0.deb. Android : PocketPM-1.5.0-release.apk. macOS : l'application se compile sur un Mac avec npm run dist:mac. Chaque fichier a son empreinte : téléchargez aussi le .sha256 et comparez.",
+      "action": {
+        "label": "Télécharger PocketPM 1.1.0",
+        "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.1.0"
+      }
+    },
+    {
       "id": "2026-12-09-canaux",
       "level": "info",
       "title": "PocketPM 1.5 : annonces et mises à jour en direct",
@@ -9,7 +21,7 @@
       "body": "Le téléphone et le PC lisent ce fichier à chaque démarrage : ce message s’affiche comme notification sur tous les appareils.",
       "action": {
         "label": "Voir les versions",
-        "url": "https://github.com/expliquemoi/amiri-musique/releases"
+        "url": "https://github.com/expliquemoi/pocketpm-releases/releases"
       }
     }
   ]
