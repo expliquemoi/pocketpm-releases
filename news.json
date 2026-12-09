@@ -1,0 +1,16 @@
+{
+  "messages": [
+    {
+      "id": "2026-12-09-canaux",
+      "level": "info",
+      "title": "PocketPM 1.5 : annonces et mises à jour en direct",
+      "from": "2026-12-09T00:00:00Z",
+      "until": "2027-03-01T00:00:00Z",
+      "body": "Le téléphone et le PC lisent ce fichier à chaque démarrage : ce message s’affiche comme notification sur tous les appareils.",
+      "action": {
+        "label": "Voir les versions",
+        "url": "https://github.com/expliquemoi/amiri-musique/releases"
+      }
+    }
+  ]
+}
