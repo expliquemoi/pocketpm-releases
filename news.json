@@ -1,28 +1,32 @@
 {
   "messages": [
     {
-      "id": "2026-12-09-telechargements",
-      "level": "info",
-      "title": "PocketPM 1.1.0 : Windows, Linux et Android sur la même page",
+      "id": "2026-12-09-pocketpm-1-2-0",
+      "level": "success",
+      "title": "PocketPM 1.2.0 : serveurs VPS, lecteur musique et mises à jour macOS",
       "from": "2026-12-09T00:00:00Z",
       "until": "2027-06-01T00:00:00Z",
-      "body": "Tout se télécharge sur la release v1.1.0. Windows : PocketPM-Setup-1.1.0.exe. Linux : PocketPM-1.1.0.AppImage ou PocketPM-1.1.0.deb. Android : PocketPM-1.5.0-release.apk. macOS : l'application se compile sur un Mac avec npm run dist:mac. Chaque fichier a son empreinte : téléchargez aussi le .sha256 et comparez.",
+      "body": "La version 1.2.0 ajoute les serveurs distants (VPS) avec installation par archive, le déploiement de sites avec HTTPS automatique, le lecteur musique, le panneau latéral de prévisualisation, les annonces détaillées et le portage macOS avec tests. Windows : PocketPM-Setup-1.2.0.exe. Linux : PocketPM-1.2.0.AppImage ou PocketPM-1.2.0.deb. Android : PocketPM-1.6.0. Chaque fichier a son empreinte : téléchargez aussi le .sha256 et comparez.",
       "action": {
-        "label": "Télécharger PocketPM 1.1.0",
-        "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.1.0"
+        "label": "Télécharger PocketPM 1.2.0",
+        "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.2.0"
       },
-      "source": "PocketPM 1.1.0",
+      "source": "PocketPM 1.2.0",
       "links": [
         {
-          "label": "Télécharger PocketPM 1.1.0",
-          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.1.0"
+          "label": "Télécharger PocketPM 1.2.0",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.2.0"
+        },
+        {
+          "label": "Notes de version",
+          "url": "https://github.com/expliquemoi/amiri-musique/blob/main/release/README.md"
         }
       ]
     },
     {
       "id": "2026-12-09-canaux",
       "level": "info",
-      "title": "PocketPM 1.5 : annonces et mises à jour en direct",
+      "title": "PocketPM : annonces et mises à jour en direct",
       "from": "2026-12-09T00:00:00Z",
       "until": "2027-03-01T00:00:00Z",
       "body": "Le téléphone et le PC lisent ce fichier à chaque démarrage : ce message s’affiche comme notification sur tous les appareils.",
@@ -30,7 +34,7 @@
         "label": "Voir les versions",
         "url": "https://github.com/expliquemoi/pocketpm-releases/releases"
       },
-      "source": "PocketPM 1.5",
+      "source": "PocketPM",
       "links": [
         {
           "label": "Voir les versions",
