@@ -1,6 +1,25 @@
 {
   "messages": [
     {
+      "id": "2026-12-10-maintenance",
+      "level": "maintenance",
+      "title": "Maintenance prévue ce soir à 22 h",
+      "from": "2026-12-10T00:00:00Z",
+      "until": "2026-12-11T06:00:00Z",
+      "body": "Le démon sera redémarré pendant environ 10 minutes. Les processus marqués « au démarrage » repartent seuls. Enregistrez votre travail avant 22 h.",
+      "action": {
+        "label": "Voir les versions",
+        "url": "https://github.com/expliquemoi/pocketpm-releases/releases"
+      },
+      "source": "PocketPM",
+      "links": [
+        {
+          "label": "Voir les versions",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-pocketpm-1-2-0",
       "level": "success",
       "title": "PocketPM 1.2.0 : serveurs VPS, lecteur musique et mises à jour macOS",
