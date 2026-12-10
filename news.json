@@ -6,7 +6,7 @@
       "title": "PocketPM 1.3.0 : aperçu redimensionnable, menu développeur et maintenance",
       "from": "2026-12-10T00:00:00Z",
       "until": "2027-06-01T00:00:00Z",
-      "body": "La version 1.3.0 corrige l’aperçu du site : le panneau se ferme, se redimensionne et passe en plein écran, et sa largeur est mémorisée. Elle ajoute un menu Développeur et un niveau d’annonce « maintenance ». Linux : PocketPM-1.3.0.AppImage ou PocketPM-1.3.0.deb. L’installateur Windows n’est pas encore publié : sous Windows, gardez la 1.2.0. Android : PocketPM-1.6.0. Chaque fichier a son empreinte : téléchargez aussi le .sha256 et comparez.",
+      "body": "La version 1.3.0 corrige l’aperçu du site : le panneau se ferme, se redimensionne et passe en plein écran, et sa largeur est mémorisée. Elle ajoute un menu Développeur et un niveau d’annonce « maintenance ». Windows : PocketPM-Setup-1.3.0.exe. Linux : PocketPM-1.3.0.AppImage ou PocketPM-1.3.0.deb. Android : PocketPM-1.6.0. Chaque fichier a son empreinte : téléchargez aussi le .sha256 et comparez.",
       "action": {
         "label": "Télécharger PocketPM 1.3.0",
         "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.3.0"
