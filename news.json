@@ -1,6 +1,49 @@
 {
   "messages": [
     {
+      "id": "2026-12-22-pocketpm-1-6-3",
+      "level": "success",
+      "title": "PocketPM 1.6.3 : Hébergement Minecraft — mode crack",
+      "from": "2026-12-22T00:00:00Z",
+      "until": "2027-06-22T00:00:00Z",
+      "body": "La version 1.6.3 est disponible. Hébergement Minecraft — mode crack : case « Mode crack » à la création et bouton « Activer le crack / Passer en premi… Windows : PocketPM-Setup-1.6.3.exe. Linux : PocketPM-Setup-1.6.3.AppImage ou PocketPM-Setup-1.6.3.deb. macOS : PocketPM-1.6.3-mac.zip (Intel et Apple silicon). Chaque fichier a son empreinte : téléchargez aussi le .sha256 et comparez. Les liens de téléchargement directs sont dans l’annonce ; les notes complètes sont sur la page de la version.",
+      "action": {
+        "label": "Télécharger PocketPM 1.6.3",
+        "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.6.3"
+      },
+      "source": "PocketPM 1.6.3",
+      "links": [
+        {
+          "label": "Télécharger PocketPM 1.6.3",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.6.3"
+        },
+        {
+          "label": "Windows — PocketPM-Setup-1.6.3.exe",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.3/PocketPM-Setup-1.6.3.exe"
+        },
+        {
+          "label": "Linux — PocketPM-Setup-1.6.3.AppImage",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.3/PocketPM-Setup-1.6.3.AppImage"
+        },
+        {
+          "label": "Linux — PocketPM-Setup-1.6.3.deb",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.3/PocketPM-Setup-1.6.3.deb"
+        },
+        {
+          "label": "Linux — pocketpm-desktop_1.6.3_amd64.deb",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.3/pocketpm-desktop_1.6.3_amd64.deb"
+        },
+        {
+          "label": "macOS — PocketPM-1.6.3-mac.zip",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.3/PocketPM-1.6.3-mac.zip"
+        },
+        {
+          "label": "Toutes les versions",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-pocketpm-1-6-2",
       "level": "success",
       "title": "PocketPM 1.6.2 : hébergement de serveurs Minecraft",
@@ -94,7 +137,7 @@
       "title": "PocketPM 1.2.0 : serveurs VPS, lecteur musique et mises à jour macOS",
       "from": "2026-12-09T00:00:00Z",
       "until": "2027-06-01T00:00:00Z",
-      "body": "La version 1.2.0 ajoute les serveurs distants (VPS) avec installation par archive, le déploiement de sites avec HTTPS automatique, le lecteur musique, le panneau latéral de prévisualisation, les annonces détaillées et le portage macOS avec tests. Windows : PocketPM-Setup-1.2.0.exe. Linux : PocketPM-1.2.0.AppImage ou PocketPM-1.2.0.deb. Android : PocketPM-1.6.0. Chaque fichier a son empreinte : téléchargez aussi le .sha256 et comparez.",
+      "body": "La version 1.2.0 ajoute les serveurs distants (VPS) avec installation par archive, le déploiement de sites avec HTTPS automatique, le lecteur musique, le panneau latéral de prévisualisation, les annonces détaillées et le portage macOS avec tests. Windows : PocketPM-Setup-1.2.0.exe. Linux : PocketPM-Setup-1.2.0.AppImage ou PocketPM-Setup-1.2.0.deb. Android : PocketPM-1.6.0. Chaque fichier a son empreinte : téléchargez aussi le .sha256 et comparez.",
       "action": {
         "label": "Télécharger PocketPM 1.2.0",
         "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.2.0"
