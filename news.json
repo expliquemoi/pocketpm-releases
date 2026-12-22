@@ -6,7 +6,7 @@
       "title": "PocketPM 1.6.2 : hébergement de serveurs Minecraft",
       "from": "2026-12-21T00:00:00Z",
       "until": "2027-06-21T00:00:00Z",
-      "body": "La version 1.6.2 ajoute un hébergeur Minecraft complet : créez et pilotez des serveurs vanilla, Paper, Purpur, Fabric, Forge ou avec votre propre fichier .jar. Démarrage, arrêt, console et commandes RCON, réglages, sauvegardes par copie de dossiers et installation de Java 21. Windows : PocketPM-Setup-1.6.2.exe. Linux : PocketPM-Setup-1.6.2.AppImage ou PocketPM-Setup-1.6.2.deb, ou PocketPM-1.6.2.AppImage et pocketpm-desktop_1.6.2_amd64.deb. macOS : PocketPM-1.6.2-mac.zip pour Intel et Apple silicon. Chaque fichier a son empreinte : téléchargez aussi le .sha256 et comparez.",
+      "body": "La version 1.6.2 ajoute un hébergeur Minecraft complet : créez et pilotez des serveurs vanilla, Paper, Purpur, Fabric, Forge ou avec votre propre fichier .jar. Démarrage, arrêt, console et commandes RCON, réglages, sauvegardes par copie de dossiers et installation de Java 21. Windows : PocketPM-Setup-1.6.2.exe. Linux : PocketPM-Setup-1.6.2.AppImage ou PocketPM-Setup-1.6.2.deb, ou PocketPM-1.6.2.AppImage et pocketpm-desktop_1.6.2_amd64.deb. macOS : PocketPM-1.6.2-mac.zip pour Intel et Apple silicon. Chaque fichier a son empreinte : téléchargez aussi le .sha256 et comparez. Les notes complètes sont sur la page de la version.",
       "action": {
         "label": "Télécharger PocketPM 1.6.2",
         "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.6.2"
@@ -18,12 +18,8 @@
           "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.6.2"
         },
         {
-          "label": "Notes de version",
-          "url": "https://github.com/expliquemoi/amiri-musique/blob/main/release/README.md"
-        },
-        {
-          "label": "Guide Minecraft",
-          "url": "https://github.com/expliquemoi/amiri-musique/blob/main/launcher/docs/MINECRAFT.md"
+          "label": "Toutes les versions",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases"
         }
       ]
     },
