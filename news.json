@@ -1,6 +1,49 @@
 {
   "messages": [
     {
+      "id": "2026-12-22-pocketpm-1-6-4",
+      "level": "success",
+      "title": "PocketPM 1.6.4 : Correctif Linux (Hyprland / Wayland)",
+      "from": "2026-12-22T00:00:00Z",
+      "until": "2027-06-22T00:00:00Z",
+      "body": "La version 1.6.4 est disponible. Correctif Linux (Hyprland / Wayland) : désactivation de l’accélération matérielle et hint Ozone automatique (ozone-pl… Windows : PocketPM-Setup-1.6.4.exe. Linux : PocketPM-Setup-1.6.4.AppImage ou PocketPM-Setup-1.6.4.deb. macOS : PocketPM-1.6.4-mac.zip (Intel et Apple silicon). Chaque fichier a son empreinte : téléchargez aussi le .sha256 et comparez. Les liens de téléchargement directs sont dans l’annonce ; les notes complètes sont sur la page de la version.",
+      "action": {
+        "label": "Télécharger PocketPM 1.6.4",
+        "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.6.4"
+      },
+      "source": "PocketPM 1.6.4",
+      "links": [
+        {
+          "label": "Télécharger PocketPM 1.6.4",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.6.4"
+        },
+        {
+          "label": "Windows — PocketPM-Setup-1.6.4.exe",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.4/PocketPM-Setup-1.6.4.exe"
+        },
+        {
+          "label": "Linux — PocketPM-Setup-1.6.4.AppImage",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.4/PocketPM-Setup-1.6.4.AppImage"
+        },
+        {
+          "label": "Linux — PocketPM-Setup-1.6.4.deb",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.4/PocketPM-Setup-1.6.4.deb"
+        },
+        {
+          "label": "Linux — pocketpm-desktop_1.6.4_amd64.deb",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.4/pocketpm-desktop_1.6.4_amd64.deb"
+        },
+        {
+          "label": "macOS — PocketPM-1.6.4-mac.zip",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.4/PocketPM-1.6.4-mac.zip"
+        },
+        {
+          "label": "Toutes les versions",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-pocketpm-1-6-3",
       "level": "success",
       "title": "PocketPM 1.6.3 : Hébergement Minecraft — mode crack",
