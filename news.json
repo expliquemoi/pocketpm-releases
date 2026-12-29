@@ -1,6 +1,49 @@
 {
   "messages": [
     {
+      "id": "2026-12-29-pocketpm-1-6-6",
+      "level": "success",
+      "title": "PocketPM 1.6.6 : Mise à jour sans coupure",
+      "from": "2026-12-29T00:00:00Z",
+      "until": "2027-06-29T00:00:00Z",
+      "body": "La version 1.6.6 est disponible. Mise à jour sans coupure : l’application de bureau et l’installateur arrêtent le démon sans tuer les bots, puis le no… Windows : PocketPM-Setup-1.6.6.exe. Linux : PocketPM-Setup-1.6.6.AppImage ou PocketPM-Setup-1.6.6.deb. macOS : PocketPM-1.6.6-mac.zip (Intel et Apple silicon). Chaque fichier a son empreinte : téléchargez aussi le .sha256 et comparez. Les liens de téléchargement directs sont dans l’annonce ; les notes complètes sont sur la page de la version.",
+      "action": {
+        "label": "Télécharger PocketPM 1.6.6",
+        "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.6.6"
+      },
+      "source": "PocketPM 1.6.6",
+      "links": [
+        {
+          "label": "Télécharger PocketPM 1.6.6",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.6.6"
+        },
+        {
+          "label": "Windows — PocketPM-Setup-1.6.6.exe",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.6/PocketPM-Setup-1.6.6.exe"
+        },
+        {
+          "label": "Linux — PocketPM-Setup-1.6.6.AppImage",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.6/PocketPM-Setup-1.6.6.AppImage"
+        },
+        {
+          "label": "Linux — PocketPM-Setup-1.6.6.deb",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.6/PocketPM-Setup-1.6.6.deb"
+        },
+        {
+          "label": "Linux — pocketpm-desktop_1.6.6_amd64.deb",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.6/pocketpm-desktop_1.6.6_amd64.deb"
+        },
+        {
+          "label": "macOS — PocketPM-1.6.6-mac.zip",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.6/PocketPM-1.6.6-mac.zip"
+        },
+        {
+          "label": "Toutes les versions",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-pocketpm-1-6-5",
       "level": "success",
       "title": "PocketPM 1.6.5 : Support à distance",
