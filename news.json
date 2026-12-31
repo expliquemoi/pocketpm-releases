@@ -1,6 +1,49 @@
 {
   "messages": [
     {
+      "id": "2026-12-31-pocketpm-1-6-7",
+      "level": "success",
+      "title": "PocketPM 1.6.7 : Client Nintendo 3DS",
+      "from": "2026-12-31T00:00:00Z",
+      "until": "2027-06-30T00:00:00Z",
+      "body": "La version 1.6.7 est disponible. Client Nintendo 3DS : homebrew Wi-Fi dans launcher/3ds/ (pocketpm3ds.3dsx) qui pilote l'API du PC (port 3737) avec le… Windows : PocketPM-Setup-1.6.7.exe. Linux : PocketPM-Setup-1.6.7.AppImage ou PocketPM-Setup-1.6.7.deb. macOS : PocketPM-1.6.7-mac.zip (Intel et Apple silicon). Chaque fichier a son empreinte : téléchargez aussi le .sha256 et comparez. Les liens de téléchargement directs sont dans l’annonce ; les notes complètes sont sur la page de la version.",
+      "action": {
+        "label": "Télécharger PocketPM 1.6.7",
+        "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.6.7"
+      },
+      "source": "PocketPM 1.6.7",
+      "links": [
+        {
+          "label": "Télécharger PocketPM 1.6.7",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/tag/v1.6.7"
+        },
+        {
+          "label": "Windows — PocketPM-Setup-1.6.7.exe",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.7/PocketPM-Setup-1.6.7.exe"
+        },
+        {
+          "label": "Linux — PocketPM-Setup-1.6.7.AppImage",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.7/PocketPM-Setup-1.6.7.AppImage"
+        },
+        {
+          "label": "Linux — PocketPM-Setup-1.6.7.deb",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.7/PocketPM-Setup-1.6.7.deb"
+        },
+        {
+          "label": "Linux — pocketpm-desktop_1.6.7_amd64.deb",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.7/pocketpm-desktop_1.6.7_amd64.deb"
+        },
+        {
+          "label": "macOS — PocketPM-1.6.7-mac.zip",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases/download/v1.6.7/PocketPM-1.6.7-mac.zip"
+        },
+        {
+          "label": "Toutes les versions",
+          "url": "https://github.com/expliquemoi/pocketpm-releases/releases"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-pocketpm-1-6-6",
       "level": "success",
       "title": "PocketPM 1.6.6 : Mise à jour sans coupure",
